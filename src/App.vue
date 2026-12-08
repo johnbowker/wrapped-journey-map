@@ -75,7 +75,7 @@ const totalKm = computed(() => matched.value.reduce((s, r) => s + kmBetween(r.fr
           <p>Turn your flight history into an animated map.</p>
         </div>
       </div>
-      <a class="fork" href="https://github.com/johnbowker/flight-journey-wrapped-map/fork" target="_blank" rel="noopener">
+      <a class="fork" href="https://github.com/johnbowker/wrapped-journey-map/fork" target="_blank" rel="noopener">
         <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="4" cy="3" r="1.75" /><circle cx="12" cy="3" r="1.75" /><circle cx="8" cy="13" r="1.75" /><path d="M4 4.75v1.5a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-1.5M8 8.25v3" /></svg>
         Fork this project
       </a>

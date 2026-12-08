@@ -1,0 +1,3 @@
+Date,Airline,Flight,From,To,Dep Terminal,Dep Gate,Arr Terminal,Arr Gate,Canceled,Diverted To
+2026-04-01,NZ,NZ5,AKL,LAX,I,7,B,151,false,
+2026-04-10,NZ,NZ6,LAX,AKL,B,148,I,5,false,

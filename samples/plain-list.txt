@@ -1,0 +1,23 @@
+Auckland to Dubai
+Dubai to Melbourne
+Melbourne to Auckland
+Auckland to San Fran
+San Fran to Houston
+Houston to Philadelphia
+Philadelphia to Rhode Island
+Rhode Island to Chicago
+Chicago to London
+London to LA
+LA to Auckland
+Auckland to Melbourne
+Melbourne to Bali
+Bali to Melbourne
+Melbourne to Auckland
+Auckland to LA
+LA to London
+London to New York
+New York to Auckland
+Auckland to New York
+New York to Auckland
+Auckland to Wellington
+Wellington to Auckland

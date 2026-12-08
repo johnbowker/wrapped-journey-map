@@ -1,0 +1,37 @@
+{
+  "name": "journey-map",
+  "version": "1.0.0",
+  "description": "Turn your flight history into an animated journey map.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "data": "node scripts/build-data.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/josefin-sans": "^5.3.1",
+    "@fontsource/limelight": "^5.3.1",
+    "@fontsource/orbitron": "^5.3.1",
+    "@fontsource/rajdhani": "^5.3.1",
+    "@fontsource/silkscreen": "^5.3.1",
+    "@fontsource/vt323": "^5.3.1",
+    "d3-geo": "^3.1.2",
+    "mp4-muxer": "^5.2.2",
+    "topojson-client": "^3.1.0",
+    "us-atlas": "^3.0.1",
+    "vue": "^3.5.47",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "i18n-iso-countries": "^7.14.0",
+    "papaparse": "^5.7.1",
+    "vite": "^8.4.1"
+  },
+  "private": true,
+  "type": "module"
+}

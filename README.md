@@ -26,7 +26,7 @@ npm run build     # static site in dist/, deploy anywhere (Netlify, Vercel, GitH
 
 Rows are sorted by date when every row has one; otherwise file order is kept. Anything that doesn't match an airport is listed for the person to fix with a code.
 
-The sample files in `samples/` cover each format. The Flighty and TripIt samples follow the column names and event titles those apps commonly use; I couldn't check them against real exports, so test with a real file before launch and add column names to `FROM`, `TO` and `DATE` in `src/lib/parse.js` if needed.
+The sample files in `samples/` cover each format. `samples/flighty_all_50_states_sample.csv` is a full Flighty-style export of 54 flights that lands in all 50 US states, a good test of the state highlights. The Flighty and TripIt samples follow the column names and event titles those apps commonly use; I couldn't check them against real exports, so test with a real file before launch and add column names to `FROM`, `TO` and `DATE` in `src/lib/parse.js` if needed.
 
 ## The styles
 
